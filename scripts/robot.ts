@@ -87,14 +87,14 @@ Cada "text" deve ter 5 parágrafos separados por \\n\\n:
     try {
       parsed = JSON.parse(content);
     } catch (err) {
-      console.log("❌ Erro ao fazer parse do JSON:", err);
+      console.error("❌ Erro ao fazer parse do JSON:", err);
       return;
     }
 
     const data = parsed.items;
 
     if (!Array.isArray(data) || data.length === 0) {
-      console.log("❌ Nenhum conteúdo válido retornado.");
+      console.error("❌ Nenhum conteúdo válido retornado.");
       return;
     }
 
@@ -104,12 +104,12 @@ Cada "text" deve ter 5 parágrafos separados por \\n\\n:
       const paragraphs = post.text.split("\n\n");
 
       if (paragraphs.length !== 5) {
-        console.log(`⚠️ Estrutura inválida: ${post.theme}`);
+        console.warn(`⚠️ Estrutura inválida: ${post.theme}`);
         continue;
       }
 
       if (!post.text.includes("•")) {
-        console.log(`⚠️ Sem bullet points: ${post.theme}`);
+        console.warn(`⚠️ Sem bullet points: ${post.theme}`);
         continue;
       }
 
