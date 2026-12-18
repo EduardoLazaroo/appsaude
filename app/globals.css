@@ -97,7 +97,7 @@ p {
    ============================================ */
 
 a {
-  color: var(--color-rose-primary);
+  color: var(--color-rose-dark);
   transition: color 200ms;
 }
 
@@ -670,7 +670,7 @@ a:hover {
   .input-error-text {
     font-size: 0.75rem;
     line-height: 1rem;
-    color: var(--color-rose-primary);
+    color: var(--color-rose-dark);
     margin-top: 0.25rem;
   }
 
@@ -744,7 +744,7 @@ a:hover {
 
   .badge-approved {
     background-color: var(--color-rose-primary);
-    color: var(--color-white);
+    color: var(--color-rose-dark);
   }
 
   .badge-rose {
@@ -779,7 +779,7 @@ a:hover {
 
   .toast.error {
     background-color: var(--color-rose-primary);
-    color: var(--color-white);
+    color: var(--color-rose-dark);
   }
 
   .toast.warning {
@@ -825,7 +825,8 @@ a:hover {
 
   .tab-button.active {
     background-color: var(--color-rose-primary);
-    color: var(--color-white);
+    color: var(--color-rose-dark);
+    font-weight: 600;
   }
 }
 
@@ -858,7 +859,7 @@ a:hover {
 
   .badge-approved {
     background-color: var(--color-rose-primary);
-    color: var(--color-white);
+    color: var(--color-rose-dark);
   }
 
   .badge-rose {
@@ -893,7 +894,7 @@ a:hover {
 
   .toast.error {
     background-color: var(--color-rose-primary);
-    color: var(--color-white);
+    color: var(--color-rose-dark);
   }
 
   .toast.warning {
@@ -939,7 +940,8 @@ a:hover {
 
   .tab-button.active {
     background-color: var(--color-rose-primary);
-    color: var(--color-white);
+    color: var(--color-rose-dark);
+    font-weight: 600;
   }
 }
 
@@ -1107,12 +1109,12 @@ a:hover {
 
   /* Button Utilities */
   .btn-icon-rose {
-    color: var(--color-rose-primary);
+    color: var(--color-rose-dark);
     transition: color 200ms;
   }
 
   .btn-icon-rose:hover {
-    color: var(--color-rose-dark);
+    color: #C2185B;
   }
 
   /* Flex Utilities */

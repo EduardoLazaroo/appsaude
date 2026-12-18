@@ -33,7 +33,7 @@ export function Tabs({ tabs, activeTab, onChange }: TabsProps) {
           className={`tab-button ${activeTab === tab.id ? 'active' : ''}`}
           onClick={() => onChange(tab.id)}
         >
-          {tab.icon && <span>{tab.icon}</span>}
+          {tab.icon && <span aria-hidden="true">{tab.icon} </span>}
           {tab.label}
         </button>
       ))}

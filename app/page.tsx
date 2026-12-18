@@ -241,9 +241,9 @@ export default function Home() {
   }
 
   const tabs = [
-    { id: 'ideias', label: '💡 Painel de Ideias', icon: '💡' },
-    { id: 'noticias', label: '📰 Notícias (RSS)', icon: '📰' },
-    { id: 'minha-ideia', label: '✏️ Minha Ideia', icon: '✏️' },
+    { id: 'ideias', label: 'Painel de Ideias', icon: '💡' },
+    { id: 'noticias', label: 'Notícias (RSS)', icon: '📰' },
+    { id: 'minha-ideia', label: 'Minha Ideia', icon: '✏️' },
   ];
 
   const totalIdeias = ideas.length;
