@@ -1,7 +1,19 @@
-node_modules
-.next
-out
+# Dependências
+node_modules/
+
+# Build do Next.js
+.next/
+out/
+*.tsbuildinfo
+
+# Variáveis de ambiente (use .env.example como modelo)
 .env
-.DS_Store
+.env*.local
+
+# Logs e arquivos temporários
+*.log
 server_output.txt
 test-query.js
+
+# Sistema
+.DS_Store
