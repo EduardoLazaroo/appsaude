@@ -1,5 +1,7 @@
 # AppSaúde — Gestão editorial de conteúdo em saúde preventiva
 
+![AppSaúde — Gestão editorial de conteúdo em saúde preventiva](docs/thumbnail.webp)
+
 Painel web para planejar, gerar com IA e aprovar posts de saúde preventiva voltados ao ambiente de trabalho. Todo texto passa por revisão humana antes de ser publicado.
 
 ![Next.js](https://img.shields.io/badge/Next.js-14-black?logo=next.js)
